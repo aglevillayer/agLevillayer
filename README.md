@@ -1,6 +1,6 @@
 # 🚀 Engineer and full-stack developper
-Hi, I'm Anne-Gaelle and I used to be an automation engineer before reconverting in the science computer world.
-As I love coding, I learn full-stack web and mobile app development.
+Hi, I'm Anne-Gaelle and I used to be an automation engineer before reconverting in the science computer world.  
+As I love coding, I learn full-stack web and mobile app development.  
 I'm also a huge fan of sports and practice in French national team, but that's another story ! 🥏
 
 
