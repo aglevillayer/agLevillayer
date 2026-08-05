@@ -30,8 +30,8 @@ I'm also a huge fan of sports and practice in French national team, but that's a
 
 # 🎓 Education & Experience
 ### Experience
+- *2026*: **Learning by myself**
 - *2024-2025*: **AppCampus / Ulteams app** - full-stack developer
-- *2025*: **Learning by myself**
 ### Education
 - *2025*: **Wild Code School** - JavaScript Application Developer (CDA - Bac+4, work-study)
 - *2012*: **INSA Lyon** - Automation engineer (Engineer diploma)
